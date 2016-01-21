@@ -32,7 +32,7 @@ dem should be able to just go off and find all the dependencies and install them
 It should also know how to install each package:
 - zip, tar, tar.gz,... Extract it
 - rpm, deb,... install it with correct command
-- dem... look inside
+- dem... look inside for path
 
 ### The package.dem file
 Instead of copying zips, tars, rpms all over the place, the project.dem file will tell dem where to go to get the file.
